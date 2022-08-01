@@ -16,7 +16,7 @@ Welcome to the Linux wiki!
 
 [Scripting](https://www.baeldung.com/linux/linux-scripting-series)
 
-[Search] (https://www.baeldung.com/linux/category/search)
+[Search](https://www.baeldung.com/linux/category/search)
 
-[Web] (https://www.baeldung.com/linux/category/web)
+[Web](https://www.baeldung.com/linux/category/web)
 
